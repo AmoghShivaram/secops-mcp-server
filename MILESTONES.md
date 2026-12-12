@@ -1,0 +1,1 @@
+- Dec 12 Sprint #1: Verified `secops-mcp-server` checks.
